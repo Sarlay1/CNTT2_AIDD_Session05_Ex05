@@ -1,0 +1,14 @@
+# Quy ước giao diện starter-booking-app
+- Dùng dữ liệu từ API hiện có; không hard-code phòng hoặc lịch mẫu vào giao diện.
+- Khi tải dữ liệu, hiển thị trạng thái đang tải và thông báo lỗi dễ thấy nếu request thất bại.
+- Màn lịch theo phòng chỉ liệt kê lịch chưa hủy của phòng đang chọn.
+- Sắp xếp lịch theo ngày tăng dần, rồi giờ bắt đầu tăng dần.
+- Phòng không có lịch phù hợp phải hiện lời nhắn trạng thái trống.
+- Màn lịch theo phòng chỉ đọc; không thêm nút hoặc form sửa, hủy hay đặt lịch.
+- Lịch hiển thị người đặt, nội dung, ngày và giờ để lễ tân tra cứu.
+- Ngày dùng thứ trong tuần và định dạng `DD/MM`, giống màn Lịch của tôi.
+- Giờ hiển thị theo định dạng 24 giờ, giống các màn hiện có.
+- Dùng màu, khoảng cách và lớp CSS sẵn có trong `src/styles.css`; không thêm style inline.
+- Mọi điều khiển nhập liệu mới phải có nhãn đọc được và liên kết với trường tương ứng.
+- Giữ nguyên hành vi của ba màn Phòng họp, Đặt phòng và Lịch của tôi.
+- Không mở rộng phạm vi ngoài yêu cầu của lời giao hiện tại.
